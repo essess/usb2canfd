@@ -1,0 +1,3 @@
+[submodule "doc/WeActStudio.USB2CANFDV2"]
+	path = doc/WeActStudio.USB2CANFDV2
+	url = https://github.com/WeActStudio/WeActStudio.USB2CANFDV2

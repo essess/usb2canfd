@@ -1,0 +1,35 @@
+# Odin language server settings. Per-editor, not part of the project.
+ols.json
+
+# Build output. Example binaries are built at the root, and the Windows tests into build/.
+/build/
+/demo
+/loopback_stress
+/slcan_text
+/speed_rx
+/speed_tx
+/speed_tx_one
+/usb2canfd_tests
+*.exe
+*.out
+*.o
+*.obj
+*.pdb
+
+# Crash dumps
+core
+core.*
+vgcore.*
+
+# Editors
+.vscode/
+.idea/
+.zed/
+.cache/
+*.swp
+*.swo
+*~
+
+# OS clutter
+.DS_Store
+Thumbs.db
